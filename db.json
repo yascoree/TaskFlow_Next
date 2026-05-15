@@ -21,11 +21,6 @@
   ],
   "projects": [
     {
-      "id": "1",
-      "name": "Site E-commerce",
-      "color": "#e74c3c"
-    },
-    {
       "id": "2",
       "name": "App Mobile",
       "color": "#3498db"
@@ -49,6 +44,11 @@
       "id": "02df",
       "name": "Test",
       "color": "#33db55"
+    },
+    {
+      "id": "1778805956476",
+      "name": "testttt",
+      "color": "#1a3547"
     }
   ],
   "columns": [
